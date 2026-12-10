@@ -1,10 +1,15 @@
 import { expect, type Locator, type Page } from '@playwright/test';
+import { Fixture, Given, Then, When } from 'playwright-bdd/decorators';
+import { env } from '../config/env';
+import { auth } from '../test-data/auth';
 import { BasePage } from './base.page';
 
 type LoginField = 'Username' | 'Password';
 
 /** OrangeHRM sign-in screen (/auth/login). */
-export class LoginPage extends BasePage {
+export
+@Fixture('loginPage')
+class LoginPage extends BasePage {
   readonly heading: Locator;
   readonly username: Locator;
   readonly password: Locator;
@@ -25,6 +30,7 @@ export class LoginPage extends BasePage {
   }
 
   /** Opens the sign-in screen and waits until the form is ready. */
+  @Given('I am on the login page')
   async goto() {
     await super.goto();
     await expect(this.loginButton).toBeVisible();
@@ -34,6 +40,27 @@ export class LoginPage extends BasePage {
     await this.username.fill(username);
     await this.password.fill(password);
     await this.loginButton.click();
+  }
+
+  @When('I sign in as the admin user')
+  async loginAsAdmin() {
+    await this.login(env.users.admin.username, env.users.admin.password);
+  }
+
+  @When('I sign in as the admin user with a wrong password')
+  async loginWithWrongPassword() {
+    await this.login(env.users.admin.username, auth.wrongPassword);
+  }
+
+  @Then('I see the login error {string}')
+  async expectError(message: string) {
+    await expect(this.errorAlert).toContainText(message);
+  }
+
+  @Then('the login form is shown')
+  async expectShown() {
+    await expect(this.page).toHaveURL(/\/auth\/login$/);
+    await expect(this.loginButton).toBeVisible();
   }
 
   /**

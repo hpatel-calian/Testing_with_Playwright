@@ -4,20 +4,22 @@
   "description": "End-to-end tests using [Playwright](https://playwright.dev).",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test",
-    "test:ui": "playwright test --ui",
-    "test:headed": "playwright test --headed",
+    "test": "bddgen && playwright test",
+    "test:ui": "bddgen && playwright test --ui",
+    "test:headed": "bddgen && playwright test --headed",
+    "bddgen": "bddgen",
+    "steps": "bddgen export",
     "report": "playwright show-report",
-    "test:smoke": "playwright test --grep @smoke",
-    "test:sanity": "playwright test --grep @sanity",
-    "test:regression": "playwright test --grep @regression",
-    "test:api": "playwright test --project=api",
+    "test:smoke": "bddgen && playwright test --grep @smoke",
+    "test:sanity": "bddgen && playwright test --grep @sanity",
+    "test:regression": "bddgen && playwright test --grep @regression",
+    "test:api": "bddgen && playwright test --project=api",
     "test:e2e": "playwright test tests/e2e",
     "test:integration": "playwright test tests/integration",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -p .",
-    "check:tags": "node scripts/check-jira-tags.mjs",
+    "check:tags": "bddgen && node scripts/check-jira-tags.mjs",
     "verify": "npm run lint && npm run typecheck && npm run check:tags"
   },
   "repository": {
@@ -39,6 +41,7 @@
     "dotenv": "^18.0.9",
     "eslint": "^10.14.0",
     "eslint-plugin-playwright": "^2.12.2",
+    "playwright-bdd": "^9.2.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.1"
   }

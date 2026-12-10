@@ -1,4 +1,5 @@
-import { test as base, request, type APIRequestContext } from '@playwright/test';
+import { request, type APIRequestContext } from '@playwright/test';
+import { test as base } from 'playwright-bdd';
 import { adminAuthFile, env } from '../config/env';
 
 /** API clients for OrangeHRM's REST API (/web/index.php/api/v2/). Each test gets its own, disposed after the test. */

@@ -1,4 +1,5 @@
 import { defineConfig, devices } from '@playwright/test';
+import { cucumberReporter, defineBddProject } from 'playwright-bdd';
 import { adminAuthFile, env } from './config/env';
 
 /**
@@ -8,6 +9,11 @@ import { adminAuthFile, env } from './config/env';
 // import dotenv from 'dotenv';
 // import path from 'path';
 // dotenv.config({ path: path.resolve(__dirname, '.env') });
+
+/* Step definitions are decorators on page objects, components and API clients; fixtures/ provides them. */
+const sharedSteps = ['pages/**/*.ts', 'apis/**/*.ts', 'fixtures/**/*.ts'];
+/* Manual and not-yet-automated cases stay in the feature files but are not turned into tests. */
+const automated = 'not @manual and not @todo';
 
 /**
  * See https://playwright.dev/docs/test-configuration.
@@ -26,6 +32,9 @@ export default defineConfig({
   reporter: [
     ['list'],
     ['html', { open: 'never' }],
+    /* Gherkin evidence report, and the JSON that feeds the traceability matrix. */
+    cucumberReporter('html', { outputFile: 'cucumber-report/index.html', externalAttachments: true }),
+    cucumberReporter('json', { outputFile: 'cucumber-report/report.json' }),
     /* On GitHub Actions, failures are also shown as annotations on the PR / run. */
     ...(process.env.CI ? [['github'] as ['github']] : []),
   ],
@@ -57,9 +66,22 @@ export default defineConfig({
     /* Signs in once and saves the session to playwright/.auth/; every other project reuses it. */
     { name: 'setup', testMatch: /.*\.setup\.ts/ },
 
-    /* Browser tests (E2E + integration). API tests are excluded and run once in the 'api' project. */
+    /* Gherkin scenarios run in a browser (features/e2e, features/integration). Manual cases are not generated. */
     {
-      name: 'chromium',
+      ...defineBddProject({
+        name: 'chromium',
+        features: ['features/e2e/**/*.feature', 'features/integration/**/*.feature'],
+        steps: [...sharedSteps, 'steps/ui/**/*.ts'],
+        tags: automated,
+      }),
+      use: { ...devices['Desktop Chrome'], storageState: adminAuthFile },
+      dependencies: ['setup'],
+    },
+
+    /* Plain Playwright specs not yet converted to Gherkin, plus the agents' seed file. */
+    {
+      name: 'legacy',
+      testMatch: '**/*.spec.ts',
       testIgnore: '**/api/**',
       use: { ...devices['Desktop Chrome'], storageState: adminAuthFile },
       dependencies: ['setup'],
@@ -79,10 +101,14 @@ export default defineConfig({
     //   dependencies: ['setup'],
     // },
 
-    /* API tests: no browser. The `api` fixture reuses the saved session cookie. */
+    /* Gherkin API scenarios (features/api): no browser. The `api` fixture reuses the saved session cookie. */
     {
-      name: 'api',
-      testMatch: '**/api/**/*.spec.ts',
+      ...defineBddProject({
+        name: 'api',
+        features: 'features/api/**/*.feature',
+        steps: sharedSteps,
+        tags: automated,
+      }),
       dependencies: ['setup'],
     },
 
