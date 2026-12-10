@@ -18,11 +18,12 @@ jobs:
     - name: Install Playwright Browsers
       # Only Chromium runs (Firefox/WebKit projects are disabled in playwright.config.ts).
       run: npx playwright install --with-deps chromium
-    # Lint (playwright-best-practices rules), type check, and fail if any test lacks a Jira tag.
-    - name: Lint, type check and Jira tag check
+    # Lint (playwright-best-practices rules), type check, and fail if a scenario lacks a test case ID or Jira tag.
+    - name: Lint, type check, test case ID and Jira tag check
       run: npm run verify
     - name: Run Playwright tests
-      run: npx playwright test
+      # Generates the tests from features/ (bddgen), then runs them.
+      run: npm test
       env:
         # Set under Settings → Secrets and variables → Actions → Variables.
         TEST_ENV: ${{ vars.TEST_ENV }}
@@ -32,4 +33,11 @@ jobs:
       with:
         name: playwright-report-${{ github.run_number }}
         path: playwright-report/
+        retention-days: 30
+    # Cucumber report: each scenario's Gherkin steps with a screenshot per step.
+    - uses: actions/upload-artifact@v4
+      if: ${{ !cancelled() }}
+      with:
+        name: cucumber-report-${{ github.run_number }}
+        path: cucumber-report/
         retention-days: 30

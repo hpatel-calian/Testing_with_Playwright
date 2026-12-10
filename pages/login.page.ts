@@ -52,15 +52,25 @@ class LoginPage extends BasePage {
     await this.login(env.users.admin.username, auth.wrongPassword);
   }
 
-  @Then('I see the login error {string}')
-  async expectError(message: string) {
-    await expect(this.errorAlert).toContainText(message);
+  @When('I sign in with an unknown username')
+  async loginWithUnknownUsername() {
+    await this.login(auth.unknownUsername, auth.wrongPassword);
   }
 
-  @Then('the login form is shown')
-  async expectShown() {
-    await expect(this.page).toHaveURL(/\/auth\/login$/);
-    await expect(this.loginButton).toBeVisible();
+  @When('I submit the login form empty')
+  async submitEmpty() {
+    await this.loginButton.click();
+  }
+
+  @When('I submit the login form with a username only')
+  async submitWithoutPassword() {
+    await this.username.fill(env.users.admin.username);
+    await this.loginButton.click();
+  }
+
+  @When('I ask to reset a forgotten password')
+  async openForgotPassword() {
+    await this.forgotPassword.click();
   }
 
   /**
@@ -72,5 +82,36 @@ class LoginPage extends BasePage {
       .locator('.oxd-input-group')
       .filter({ has: this.page.locator('label', { hasText: new RegExp(`^${field}$`) }) })
       .locator('.oxd-input-field-error-message');
+  }
+
+  @Then('the login form is shown')
+  async expectShown() {
+    await this.expectUrl();
+    await expect(this.loginButton).toBeVisible();
+  }
+
+  @Then('the login form shows Username, a masked Password, Login and Forgot your password')
+  async expectFormFields() {
+    await expect(this.heading).toBeVisible();
+    await expect(this.username).toBeVisible();
+    await expect(this.password).toBeVisible();
+    await expect(this.password).toHaveAttribute('type', 'password');
+    await expect(this.loginButton).toBeVisible();
+    await expect(this.forgotPassword).toBeVisible();
+  }
+
+  @Then('I see the login error {string}')
+  async expectError(message: string) {
+    await expect(this.errorAlert).toContainText(message);
+  }
+
+  @Then('I see {string} under the {string} field')
+  async expectFieldError(message: string, field: LoginField) {
+    await expect(this.fieldError(field)).toHaveText(message);
+  }
+
+  @Then('I see no message under the {string} field')
+  async expectNoFieldError(field: LoginField) {
+    await expect(this.fieldError(field)).toBeHidden();
   }
 }

@@ -50,10 +50,10 @@ export default defineConfig({
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
 
-    /* Test evidence: on CI keep a trace and screenshot for every test (pass or fail), for audit.
-       Locally only keep them when a test fails. See https://playwright.dev/docs/trace-viewer */
-    trace: process.env.CI ? 'on' : 'retain-on-failure',
-    screenshot: process.env.CI ? 'on' : 'only-on-failure',
+    /* Test evidence: every Gherkin step attaches a screenshot (steps/ui/evidence.hooks.ts), pass or fail.
+       A trace, a final screenshot and a video are kept only when a scenario fails. */
+    trace: 'retain-on-failure',
+    screenshot: 'only-on-failure',
     video: 'retain-on-failure',
 
     /* Locally, the Zscaler proxy re-signs HTTPS traffic, which Chromium/Firefox reject.
@@ -78,11 +78,10 @@ export default defineConfig({
       dependencies: ['setup'],
     },
 
-    /* Plain Playwright specs not yet converted to Gherkin, plus the agents' seed file. */
+    /* The seed file the Playwright test agents start from. The only plain spec; every test case is Gherkin. */
     {
-      name: 'legacy',
-      testMatch: '**/*.spec.ts',
-      testIgnore: '**/api/**',
+      name: 'seed',
+      testMatch: 'seed.spec.ts',
       use: { ...devices['Desktop Chrome'], storageState: adminAuthFile },
       dependencies: ['setup'],
     },

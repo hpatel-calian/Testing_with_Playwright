@@ -14,13 +14,14 @@
     "test:sanity": "bddgen && playwright test --grep @sanity",
     "test:regression": "bddgen && playwright test --grep @regression",
     "test:api": "bddgen && playwright test --project=api",
-    "test:e2e": "playwright test tests/e2e",
-    "test:integration": "playwright test tests/integration",
+    "test:e2e": "bddgen && playwright test --project=chromium features/e2e",
+    "test:integration": "bddgen && playwright test --project=chromium features/integration",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -p .",
     "check:tags": "bddgen && node scripts/check-jira-tags.mjs",
-    "verify": "npm run lint && npm run typecheck && npm run check:tags"
+    "check:ids": "node scripts/check-test-ids.mjs",
+    "verify": "npm run lint && npm run typecheck && npm run check:ids && npm run check:tags"
   },
   "repository": {
     "type": "git",
@@ -35,6 +36,8 @@
   },
   "homepage": "https://github.com/hpatel-calian/Testing_with_Playwright#readme",
   "devDependencies": {
+    "@cucumber/gherkin": "^39.1.0",
+    "@cucumber/messages": "^32.3.1",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.64.1",
     "@types/node": "^26.6.6",
