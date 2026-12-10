@@ -4,6 +4,7 @@ node_modules/
 /blob-report/
 /cucumber-report/
 /traceability-report/
+/site/
 /.features-gen/
 /playwright/.cache/
 /playwright/.auth/

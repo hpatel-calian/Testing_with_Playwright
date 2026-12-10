@@ -21,9 +21,11 @@ jobs:
     # Lint (playwright-best-practices rules), type check, and fail if a scenario lacks a test case ID or Jira tag.
     - name: Lint, type check, test case ID and Jira tag check
       run: npm run verify
-    - name: Run Playwright tests
+    # Pull requests and pushes run the smoke suite; the scheduled evidence workflow runs smoke daily and the full
+    # regression weekly.
+    - name: Run smoke tests
       # Generates the tests from features/ (bddgen), then runs them.
-      run: npm test
+      run: npm run test:smoke
       env:
         # Set under Settings → Secrets and variables → Actions → Variables.
         TEST_ENV: ${{ vars.TEST_ENV }}

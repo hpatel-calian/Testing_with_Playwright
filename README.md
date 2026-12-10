@@ -153,6 +153,24 @@ summary per ticket. Results are remembered in `traceability-report/history.json`
 the last regression result of the other test cases. Set `JIRA_BASE_URL` (e.g. `https://yourcompany.atlassian.net`)
 to turn ticket keys into links.
 
+## Daily evidence
+
+`.github/workflows/evidence.yml` runs the smoke suite every day (05:00 UTC) and the regression suite every Sunday
+(02:00 UTC); it can also be started by hand from the Actions tab with either suite. Each run:
+
+1. restores the evidence site and the result history from the `gh-pages` branch,
+2. runs the suite and rebuilds the traceability matrix,
+3. adds the run's Gherkin report and Playwright report under `runs/<date>-<suite>-<run number>/`,
+4. removes runs older than 90 days and publishes the site to `gh-pages`.
+
+The site's front page lists every kept run with its result and links, plus the current traceability matrix. The same
+reports are also attached to the workflow run as an artifact for 30 days.
+
+**One-time setup:** in the repository's Settings → Pages, choose "Deploy from a branch" and the `gh-pages` branch.
+The site is public, like the application under test. Scheduled runs only start once the workflow is on `main`.
+
+Pull requests and pushes to `main` run the smoke suite only (`.github/workflows/playwright.yml`).
+
 **Local note:** behind the Zscaler proxy, run with `NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/zscaler.crt` when downloading browsers. Locally, tests ignore HTTPS certificate errors; on CI they don't.
 
 ## Writing tests with Claude Code (agents + skill)

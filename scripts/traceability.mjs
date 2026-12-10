@@ -4,32 +4,14 @@
 //          traceability-report/history.json  the last known result of each test case (kept between runs)
 //   Writes traceability-report/index.html, matrix.csv and history.json
 // JIRA_BASE_URL (e.g. https://yourcompany.atlassian.net) turns ticket keys into links.
-import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { JIRA_KEY, readScenarios } from './lib/features.mjs';
+import { readRun } from './lib/results.mjs';
 
-const RESULTS = 'cucumber-report/report.json';
 const OUT = 'traceability-report';
 const HISTORY = `${OUT}/history.json`;
 const TYPE_TAGS = ['@smoke', '@sanity', '@regression'];
 const jiraBaseUrl = (process.env.JIRA_BASE_URL ?? '').replace(/\/+$/, '');
-
-/** The result of each test case in the last run: { '@TC-AUTH-001': 'Passed' | 'Failed' | 'Skipped' }. */
-function readRun() {
-  const run = {};
-  if (!existsSync(RESULTS)) return { run, ranAt: undefined };
-  for (const feature of JSON.parse(readFileSync(RESULTS, 'utf8'))) {
-    for (const element of feature.elements ?? []) {
-      const id = (element.tags ?? []).map((tag) => tag.name).find((name) => name.startsWith('@TC-'));
-      if (!id) continue;
-      const statuses = (element.steps ?? []).map((step) => step.result?.status);
-      const failed = statuses.some((status) => status && status !== 'passed' && status !== 'skipped');
-      const passed = statuses.length > 0 && statuses.every((status) => status === 'passed');
-      // A retried scenario appears once per attempt; the last attempt is the result.
-      run[id] = failed ? 'Failed' : passed ? 'Passed' : 'Skipped';
-    }
-  }
-  return { run, ranAt: statSync(RESULTS).mtime.toISOString() };
-}
 
 const history = existsSync(HISTORY) ? JSON.parse(readFileSync(HISTORY, 'utf8')) : {};
 const { run, ranAt } = readRun();

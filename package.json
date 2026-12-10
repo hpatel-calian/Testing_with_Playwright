@@ -10,6 +10,7 @@
     "bddgen": "bddgen",
     "steps": "bddgen export",
     "matrix": "node scripts/traceability.mjs",
+    "evidence": "node scripts/publish-evidence.mjs",
     "report": "playwright show-report",
     "test:smoke": "bddgen && playwright test --grep @smoke",
     "test:sanity": "bddgen && playwright test --grep @sanity",
