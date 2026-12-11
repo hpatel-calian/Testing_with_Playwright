@@ -2,8 +2,14 @@ node_modules/
 /test-results/
 /playwright-report/
 /blob-report/
+/cucumber-report/
+/traceability-report/
+/site/
+/.features-gen/
 /playwright/.cache/
 /playwright/.auth/
 .env
 .env.*
 !.env.example
+/.playwright-mcp/
+/docs/

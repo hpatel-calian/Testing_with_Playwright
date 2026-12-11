@@ -2,7 +2,8 @@
 import { execFileSync } from 'node:child_process';
 
 const untagged = '@[A-Z][A-Z0-9]+-[0-9]+|@no-jira';
-const out = execFileSync('npx', ['playwright', 'test', '--list', '--grep-invert', untagged, '--pass-with-no-tests'], {
+// --reporter=list keeps the configured Cucumber reporters out of this listing, so it cannot overwrite a run's reports.
+const out = execFileSync('npx', ['playwright', 'test', '--list', '--reporter=list', '--grep-invert', untagged, '--pass-with-no-tests'], {
   encoding: 'utf8',
 });
 // Dependency projects (the 'setup' sign-in) are always listed alongside matches, so ignore them.

@@ -18,18 +18,39 @@ jobs:
     - name: Install Playwright Browsers
       # Only Chromium runs (Firefox/WebKit projects are disabled in playwright.config.ts).
       run: npx playwright install --with-deps chromium
-    # Lint (playwright-best-practices rules), type check, and fail if any test lacks a Jira tag.
-    - name: Lint, type check and Jira tag check
+    # Lint (playwright-best-practices rules), type check, and fail if a scenario lacks a test case ID or Jira tag.
+    - name: Lint, type check, test case ID and Jira tag check
       run: npm run verify
-    - name: Run Playwright tests
-      run: npx playwright test
+    # Merge gate: a pull request runs every automated scenario already in the repository together with the new
+    # ones, so a change that breaks a previously working test fails here. Require this check ("test") in the branch
+    # protection of main so a pull request can only be merged when it passes.
+    - name: Run all tests (existing and new)
+      # Generates the tests from features/ (bddgen), then runs them.
+      run: npm test
       env:
         # Set under Settings → Secrets and variables → Actions → Variables.
         TEST_ENV: ${{ vars.TEST_ENV }}
+    # Jira ticket → test case → result for this run, as proof of what was run against the change.
+    - name: Build the traceability matrix
+      if: ${{ !cancelled() }}
+      run: npm run matrix
     # Playwright HTML report (steps, screenshots, traces) for this run.
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
         name: playwright-report-${{ github.run_number }}
         path: playwright-report/
+        retention-days: 30
+    # Cucumber report: each scenario's Gherkin steps with a screenshot per step.
+    - uses: actions/upload-artifact@v4
+      if: ${{ !cancelled() }}
+      with:
+        name: cucumber-report-${{ github.run_number }}
+        path: cucumber-report/
+        retention-days: 30
+    - uses: actions/upload-artifact@v4
+      if: ${{ !cancelled() }}
+      with:
+        name: traceability-report-${{ github.run_number }}
+        path: traceability-report/
         retention-days: 30
