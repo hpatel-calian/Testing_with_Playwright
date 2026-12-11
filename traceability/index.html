@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traceability matrix</title>
+<style>
+  body { font: 14px/1.45 system-ui, sans-serif; margin: 2rem; color: #1b1f24; background: #fff; }
+  h1 { font-size: 1.5rem; margin: 0 0 .25rem; } h2 { font-size: 1.1rem; margin: 2rem 0 .5rem; }
+  p.meta { color: #57606a; margin: 0 0 1rem; }
+  .scroll { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; padding: .4rem .6rem; border-bottom: 1px solid #d8dee4; vertical-align: top; }
+  th { background: #f6f8fa; white-space: nowrap; } td.num, th.num { text-align: right; }
+  td.nowrap { white-space: nowrap; } td.src { color: #57606a; font-size: 12px; }
+  .badge { display: inline-block; padding: 0 .5rem; border-radius: 1rem; border: 1px solid; font-weight: 600; white-space: nowrap; }
+  .passed { color: #116329; border-color: #116329; background: #dafbe1; }
+  .failed, .failing { color: #a40e26; border-color: #a40e26; background: #ffebe9; }
+  .not-run, .incomplete, .manual, .to-automate { color: #7d4e00; border-color: #7d4e00; background: #fff8c5; }
+  .automated { color: #0550ae; border-color: #0550ae; background: #ddf4ff; }
+</style>
+</head>
+<body>
+<h1>Traceability matrix</h1>
+<p class="meta">14 test case(s) across 2 Jira ticket(s). Generated 2026-12-11 19:19 UTC; last run read: 2026-12-11 19:19 UTC. Each result is the last known result of that test case.</p>
+
+<h2>Summary by Jira ticket</h2>
+<div class="scroll"><table>
+<thead><tr><th>Jira ticket</th><th>Status</th><th class="num">Test cases</th><th class="num">Automated</th><th class="num">Passed</th><th class="num">Failed</th><th class="num">Not run</th><th class="num">Manual / to automate</th></tr></thead>
+<tbody>
+<tr><td class="nowrap">PROJ-100</td><td><span class="badge incomplete">Incomplete</span></td><td class="num">5</td><td class="num">5</td><td class="num">3</td><td class="num">0</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td><span class="badge incomplete">Incomplete</span></td><td class="num">9</td><td class="num">9</td><td class="num">2</td><td class="num">0</td><td class="num">7</td><td class="num">0</td></tr>
+</tbody></table></div>
+
+<h2>Test cases</h2>
+<div class="scroll"><table>
+<thead><tr><th>Jira ticket</th><th>Test case</th><th>Feature</th><th>Scenario</th><th>Type</th><th>Automation</th><th>Last result</th><th>Last run</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td class="nowrap">PROJ-100</td><td class="nowrap">TC-DASH-001</td><td>Dashboard</td><td>The dashboard opens after sign-in with its heading and footer</td><td>smoke, sanity, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge passed">Passed</span></td><td class="nowrap">2026-12-11 19:19 UTC</td><td class="src">features/e2e/dashboard/dashboard.feature:10</td></tr>
+<tr><td class="nowrap">PROJ-100</td><td class="nowrap">TC-DASH-002</td><td>Dashboard</td><td>All seven dashboard widgets are shown with their titles</td><td>smoke, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge passed">Passed</span></td><td class="nowrap">2026-12-11 19:19 UTC</td><td class="src">features/e2e/dashboard/dashboard.feature:16</td></tr>
+<tr><td class="nowrap">PROJ-100</td><td class="nowrap">TC-DASH-008</td><td>Dashboard</td><td>The side menu lists the application modules and a module link opens its screen</td><td>smoke, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge passed">Passed</span></td><td class="nowrap">2026-12-11 19:19 UTC</td><td class="src">features/e2e/dashboard/dashboard.feature:27</td></tr>
+<tr><td class="nowrap">PROJ-100</td><td class="nowrap">TC-DASH-009</td><td>Dashboard</td><td>Searching the side menu filters the modules</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/dashboard/dashboard.feature:47</td></tr>
+<tr><td class="nowrap">PROJ-100</td><td class="nowrap">TC-DASH-010</td><td>Dashboard</td><td>The side menu can be collapsed and expanded</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/dashboard/dashboard.feature:68</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-001</td><td>Login</td><td>The login form shows Username, a masked Password, Login and Forgot your password</td><td>smoke, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge passed">Passed</span></td><td class="nowrap">2026-12-11 19:19 UTC</td><td class="src">features/e2e/auth/login.feature:10</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-002</td><td>Login</td><td>Valid admin credentials open the dashboard</td><td>smoke, sanity, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge passed">Passed</span></td><td class="nowrap">2026-12-11 19:19 UTC</td><td class="src">features/e2e/auth/login.feature:14</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-003</td><td>Login</td><td>A wrong password shows &quot;Invalid credentials&quot; and stays on the login page</td><td>sanity, regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:19</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-004</td><td>Login</td><td>An unknown username shows &quot;Invalid credentials&quot;</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:25</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-005</td><td>Login</td><td>Login with empty fields shows Required under Username and Password</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:30</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-006</td><td>Login</td><td>Login without a password shows Required under Password only</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:36</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-007</td><td>Login</td><td>&quot;Forgot your password?&quot; opens Reset Password, and Cancel returns to login</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:42</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-008</td><td>Login</td><td>A signed-out user opening the dashboard is sent to login</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:50</td></tr>
+<tr><td class="nowrap">PROJ-306</td><td class="nowrap">TC-AUTH-009</td><td>Login</td><td>Logout returns to login, and the dashboard needs signing in again</td><td>regression</td><td><span class="badge automated">Automated</span></td><td><span class="badge not-run">Not run</span></td><td class="nowrap"></td><td class="src">features/e2e/auth/login.feature:55</td></tr>
+</tbody></table></div>
+</body>
+</html>

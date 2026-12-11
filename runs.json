@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2026-12-11-smoke-1",
+    "date": "2026-12-11T19:19:25.780Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/48856511512"
+  }
+]

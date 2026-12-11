@@ -1,0 +1,22 @@
+{
+  "@TC-AUTH-001": {
+    "result": "Passed",
+    "ranAt": "2026-12-11T19:19:25.505Z"
+  },
+  "@TC-AUTH-002": {
+    "result": "Passed",
+    "ranAt": "2026-12-11T19:19:25.505Z"
+  },
+  "@TC-DASH-001": {
+    "result": "Passed",
+    "ranAt": "2026-12-11T19:19:25.505Z"
+  },
+  "@TC-DASH-002": {
+    "result": "Passed",
+    "ranAt": "2026-12-11T19:19:25.505Z"
+  },
+  "@TC-DASH-008": {
+    "result": "Passed",
+    "ranAt": "2026-12-11T19:19:25.505Z"
+  }
+}
