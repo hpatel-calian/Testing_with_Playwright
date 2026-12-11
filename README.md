@@ -169,7 +169,9 @@ reports are also attached to the workflow run as an artifact for 30 days.
 **One-time setup:** in the repository's Settings → Pages, choose "Deploy from a branch" and the `gh-pages` branch.
 The site is public, like the application under test. Scheduled runs only start once the workflow is on `main`.
 
-Pull requests and pushes to `main` run the smoke suite only (`.github/workflows/playwright.yml`).
+Pull requests and pushes to `main` run `verify` and then every automated scenario, existing and new
+(`.github/workflows/playwright.yml`). This is the merge gate: a change that breaks a previously working test fails
+the `test` check, and the pull request must not be merged until it passes.
 
 **Local note:** behind the Zscaler proxy, run with `NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/zscaler.crt` when downloading browsers. Locally, tests ignore HTTPS certificate errors; on CI they don't.
 
