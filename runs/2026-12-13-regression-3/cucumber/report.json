@@ -1,0 +1,1165 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;the-login-form-shows-username,-a-masked-password,-login-and-forgot-your-password",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "The login form shows Username, a masked Password, Login and Forgot your password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 3007000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the login form shows Username, a masked Password, Login and Forgot your password",
+            "result": {
+              "status": "passed",
+              "duration": 94000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-001",
+            "line": 9
+          },
+          {
+            "name": "@smoke",
+            "line": 9
+          },
+          {
+            "name": "@regression",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;valid-admin-credentials-open-the-dashboard",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Valid admin credentials open the dashboard",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2899000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I sign in as the admin user",
+            "result": {
+              "status": "passed",
+              "duration": 1189000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 1827000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-002",
+            "line": 13
+          },
+          {
+            "name": "@smoke",
+            "line": 13
+          },
+          {
+            "name": "@sanity",
+            "line": 13
+          },
+          {
+            "name": "@regression",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;a-wrong-password-shows-\"invalid-credentials\"-and-stays-on-the-login-page",
+        "keyword": "Scenario",
+        "line": 19,
+        "name": "A wrong password shows \"Invalid credentials\" and stays on the login page",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 3141000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "I sign in as the admin user with a wrong password",
+            "result": {
+              "status": "passed",
+              "duration": 1474000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "I see the login error \"Invalid credentials\"",
+            "result": {
+              "status": "passed",
+              "duration": 68000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "the login form is shown",
+            "result": {
+              "status": "passed",
+              "duration": 61000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-003",
+            "line": 18
+          },
+          {
+            "name": "@sanity",
+            "line": 18
+          },
+          {
+            "name": "@regression",
+            "line": 18
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;an-unknown-username-shows-\"invalid-credentials\"",
+        "keyword": "Scenario",
+        "line": 25,
+        "name": "An unknown username shows \"Invalid credentials\"",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 3002000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 26,
+            "name": "I sign in with an unknown username",
+            "result": {
+              "status": "passed",
+              "duration": 1169000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "I see the login error \"Invalid credentials\"",
+            "result": {
+              "status": "passed",
+              "duration": 91000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-004",
+            "line": 24
+          },
+          {
+            "name": "@regression",
+            "line": 24
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;login-with-empty-fields-shows-required-under-username-and-password",
+        "keyword": "Scenario",
+        "line": 30,
+        "name": "Login with empty fields shows Required under Username and Password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2906000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 31,
+            "name": "I submit the login form empty",
+            "result": {
+              "status": "passed",
+              "duration": 95000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "I see \"Required\" under the \"Username\" field",
+            "result": {
+              "status": "passed",
+              "duration": 93000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 33,
+            "name": "I see \"Required\" under the \"Password\" field",
+            "result": {
+              "status": "passed",
+              "duration": 65000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-005",
+            "line": 29
+          },
+          {
+            "name": "@regression",
+            "line": 29
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;login-without-a-password-shows-required-under-password-only",
+        "keyword": "Scenario",
+        "line": 36,
+        "name": "Login without a password shows Required under Password only",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2895000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "I submit the login form with a username only",
+            "result": {
+              "status": "passed",
+              "duration": 112000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 38,
+            "name": "I see \"Required\" under the \"Password\" field",
+            "result": {
+              "status": "passed",
+              "duration": 64000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I see no message under the \"Username\" field",
+            "result": {
+              "status": "passed",
+              "duration": 83000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-006",
+            "line": 35
+          },
+          {
+            "name": "@regression",
+            "line": 35
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;\"forgot-your-password?\"-opens-reset-password,-and-cancel-returns-to-login",
+        "keyword": "Scenario",
+        "line": 42,
+        "name": "\"Forgot your password?\" opens Reset Password, and Cancel returns to login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2936000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "I ask to reset a forgotten password",
+            "result": {
+              "status": "passed",
+              "duration": 858000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the reset password page is shown",
+            "result": {
+              "status": "passed",
+              "duration": 47000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "I see the \"Reset Password\" heading",
+            "result": {
+              "status": "passed",
+              "duration": 48000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 46,
+            "name": "I cancel the password reset",
+            "result": {
+              "status": "passed",
+              "duration": 739000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 47,
+            "name": "the login form is shown",
+            "result": {
+              "status": "passed",
+              "duration": 68000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-007",
+            "line": 41
+          },
+          {
+            "name": "@regression",
+            "line": 41
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;a-signed-out-user-opening-the-dashboard-is-sent-to-login",
+        "keyword": "Scenario",
+        "line": 50,
+        "name": "A signed-out user opening the dashboard is sent to login",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2761000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 51,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 1126000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 52,
+            "name": "the login form is shown",
+            "result": {
+              "status": "passed",
+              "duration": 69000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-008",
+            "line": 49
+          },
+          {
+            "name": "@regression",
+            "line": 49
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;logout-returns-to-login,-and-the-dashboard-needs-signing-in-again",
+        "keyword": "Scenario",
+        "line": 55,
+        "name": "Logout returns to login, and the dashboard needs signing in again",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 2960000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 56,
+            "name": "I sign in as the admin user",
+            "result": {
+              "status": "passed",
+              "duration": 1169000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 57,
+            "name": "I log out",
+            "result": {
+              "status": "passed",
+              "duration": 2287000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 58,
+            "name": "the login form is shown",
+            "result": {
+              "status": "passed",
+              "duration": 72000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 59,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 1016000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 60,
+            "name": "the login form is shown",
+            "result": {
+              "status": "passed",
+              "duration": 66000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-009",
+            "line": 54
+          },
+          {
+            "name": "@regression",
+            "line": 54
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features/e2e/auth/login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;the-dashboard-opens-after-sign-in-with-its-heading-and-footer",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "The dashboard opens after sign-in with its heading and footer",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 4057000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 119000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I see the \"Dashboard\" heading",
+            "result": {
+              "status": "passed",
+              "duration": 113000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "the footer shows the OrangeHRM version text",
+            "result": {
+              "status": "passed",
+              "duration": 115000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-001",
+            "line": 9
+          },
+          {
+            "name": "@smoke",
+            "line": 9
+          },
+          {
+            "name": "@sanity",
+            "line": 9
+          },
+          {
+            "name": "@regression",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;all-seven-dashboard-widgets-are-shown-with-their-titles",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "All seven dashboard widgets are shown with their titles",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 4530000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Time at Work"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "My Actions"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Quick Launch"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Buzz Latest Posts"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employees on Leave Today"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employee Distribution by Sub Unit"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employee Distribution by Location"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I see these dashboard widgets",
+            "result": {
+              "status": "passed",
+              "duration": 176000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-002",
+            "line": 15
+          },
+          {
+            "name": "@smoke",
+            "line": 15
+          },
+          {
+            "name": "@regression",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;the-side-menu-lists-the-application-modules-and-a-module-link-opens-its-screen",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "The side menu lists the application modules and a module link opens its screen",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 3953000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Admin"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "PIM"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Leave"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Time"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Recruitment"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "My Info"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Performance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Dashboard"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Directory"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Maintenance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Claim"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Buzz"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "the side menu lists these modules",
+            "result": {
+              "status": "passed",
+              "duration": 129000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "I open the \"PIM\" module from the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 2174000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "I see the \"PIM\" heading",
+            "result": {
+              "status": "passed",
+              "duration": 128000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "I open the \"Dashboard\" module from the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 1644000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 99000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-008",
+            "line": 26
+          },
+          {
+            "name": "@smoke",
+            "line": 26
+          },
+          {
+            "name": "@regression",
+            "line": 26
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;searching-the-side-menu-filters-the-modules",
+        "keyword": "Scenario",
+        "line": 47,
+        "name": "Searching the side menu filters the modules",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 3957000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I search the side menu for \"Lea\"",
+            "result": {
+              "status": "passed",
+              "duration": 135000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "only the \"Leave\" module is listed in the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 113000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 50,
+            "name": "I search the side menu for \"zzzz\"",
+            "result": {
+              "status": "passed",
+              "duration": 116000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 51,
+            "name": "no module is listed in the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 117000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 52,
+            "name": "I clear the side menu search",
+            "result": {
+              "status": "passed",
+              "duration": 134000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Admin"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "PIM"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Leave"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Time"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Recruitment"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "My Info"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Performance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Dashboard"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Directory"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Maintenance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Claim"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Buzz"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 53,
+            "name": "the side menu lists these modules",
+            "result": {
+              "status": "passed",
+              "duration": 117000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-009",
+            "line": 46
+          },
+          {
+            "name": "@regression",
+            "line": 46
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;the-side-menu-can-be-collapsed-and-expanded",
+        "keyword": "Scenario",
+        "line": 68,
+        "name": "The side menu can be collapsed and expanded",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 4004000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 69,
+            "name": "I collapse the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 192000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 70,
+            "name": "the side menu is collapsed",
+            "result": {
+              "status": "passed",
+              "duration": 136000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 71,
+            "name": "I expand the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 182000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 72,
+            "name": "the side menu is expanded",
+            "result": {
+              "status": "passed",
+              "duration": 130000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-010",
+            "line": 67
+          },
+          {
+            "name": "@regression",
+            "line": 67
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-dashboard",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashboard",
+    "tags": [],
+    "uri": "features/e2e/dashboard/dashboard.feature"
+  }
+]
