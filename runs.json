@@ -1,0 +1,236 @@
+[
+  {
+    "id": "2027-01-02-smoke-26",
+    "date": "2027-01-02T11:56:05.922Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/53293679371"
+  },
+  {
+    "id": "2027-01-01-smoke-25",
+    "date": "2027-01-01T13:24:04.916Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/53144382755"
+  },
+  {
+    "id": "2026-12-31-smoke-24",
+    "date": "2026-12-31T12:53:07.170Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52967805482"
+  },
+  {
+    "id": "2026-12-30-smoke-23",
+    "date": "2026-12-30T12:31:52.163Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52750178249"
+  },
+  {
+    "id": "2026-12-29-smoke-22",
+    "date": "2026-12-29T13:17:53.892Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52528581412"
+  },
+  {
+    "id": "2026-12-28-smoke-21",
+    "date": "2026-12-28T13:53:36.929Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52308814135"
+  },
+  {
+    "id": "2026-12-27-smoke-20",
+    "date": "2026-12-27T11:35:06.560Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52102199144"
+  },
+  {
+    "id": "2026-12-27-regression-19",
+    "date": "2026-12-27T08:08:11.656Z",
+    "suite": "regression",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/52078957522"
+  },
+  {
+    "id": "2026-12-26-smoke-18",
+    "date": "2026-12-26T11:26:22.032Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/51940778462"
+  },
+  {
+    "id": "2026-12-25-smoke-17",
+    "date": "2026-12-25T11:55:38.354Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/51780919727"
+  },
+  {
+    "id": "2026-12-24-smoke-16",
+    "date": "2026-12-24T12:05:24.522Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/51581013024"
+  },
+  {
+    "id": "2026-12-23-smoke-15",
+    "date": "2026-12-23T12:03:50.345Z",
+    "suite": "smoke",
+    "passed": 1,
+    "failed": 3,
+    "skipped": 1,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/51326388611"
+  },
+  {
+    "id": "2026-12-22-smoke-14",
+    "date": "2026-12-22T12:24:11.524Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/51056197066"
+  },
+  {
+    "id": "2026-12-21-smoke-13",
+    "date": "2026-12-21T12:34:10.943Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50801318204"
+  },
+  {
+    "id": "2026-12-20-smoke-12",
+    "date": "2026-12-20T10:34:37.678Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50613836371"
+  },
+  {
+    "id": "2026-12-20-regression-11",
+    "date": "2026-12-20T07:32:30.879Z",
+    "suite": "regression",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50596705352"
+  },
+  {
+    "id": "2026-12-19-smoke-10",
+    "date": "2026-12-19T10:28:20.613Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50476134244"
+  },
+  {
+    "id": "2026-12-18-smoke-9",
+    "date": "2026-12-18T10:56:25.361Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50280442055"
+  },
+  {
+    "id": "2026-12-17-smoke-8",
+    "date": "2026-12-17T11:27:51.935Z",
+    "suite": "smoke",
+    "passed": 3,
+    "failed": 2,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/50041679051"
+  },
+  {
+    "id": "2026-12-16-smoke-7",
+    "date": "2026-12-16T15:46:34.429Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49836709005"
+  },
+  {
+    "id": "2026-12-16-smoke-6",
+    "date": "2026-12-16T00:54:53.067Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49687622821"
+  },
+  {
+    "id": "2026-12-14-smoke-5",
+    "date": "2026-12-14T21:57:21.631Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49402581174"
+  },
+  {
+    "id": "2026-12-13-smoke-4",
+    "date": "2026-12-13T19:42:33.745Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49154692671"
+  },
+  {
+    "id": "2026-12-13-regression-3",
+    "date": "2026-12-13T15:28:17.325Z",
+    "suite": "regression",
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49127568412"
+  },
+  {
+    "id": "2026-12-12-smoke-2",
+    "date": "2026-12-12T20:22:40.992Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/49021739240"
+  },
+  {
+    "id": "2026-12-11-smoke-1",
+    "date": "2026-12-11T19:19:25.780Z",
+    "suite": "smoke",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "runUrl": "https://github.com/hpatel-calian/Testing_with_Playwright/actions/runs/48856511512"
+  }
+]

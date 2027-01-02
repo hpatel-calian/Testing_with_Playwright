@@ -1,0 +1,58 @@
+{
+  "@TC-AUTH-001": {
+    "result": "Passed",
+    "ranAt": "2027-01-02T11:56:05.613Z"
+  },
+  "@TC-AUTH-002": {
+    "result": "Passed",
+    "ranAt": "2027-01-02T11:56:05.613Z"
+  },
+  "@TC-DASH-001": {
+    "result": "Passed",
+    "ranAt": "2027-01-02T11:56:05.613Z"
+  },
+  "@TC-DASH-002": {
+    "result": "Passed",
+    "ranAt": "2027-01-02T11:56:05.613Z"
+  },
+  "@TC-DASH-008": {
+    "result": "Passed",
+    "ranAt": "2027-01-02T11:56:05.613Z"
+  },
+  "@TC-AUTH-003": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-004": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-005": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-006": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-007": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-008": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-AUTH-009": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-DASH-009": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  },
+  "@TC-DASH-010": {
+    "result": "Passed",
+    "ranAt": "2026-12-27T08:08:11.454Z"
+  }
+}

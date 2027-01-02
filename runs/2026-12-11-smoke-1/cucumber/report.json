@@ -1,0 +1,448 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;the-login-form-shows-username,-a-masked-password,-login-and-forgot-your-password",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "The login form shows Username, a masked Password, Login and Forgot your password",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 3861000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the login form shows Username, a masked Password, Login and Forgot your password",
+            "result": {
+              "status": "passed",
+              "duration": 92000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-001",
+            "line": 9
+          },
+          {
+            "name": "@smoke",
+            "line": 9
+          },
+          {
+            "name": "@regression",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login;only-valid-credentials-sign-a-user-in;valid-admin-credentials-open-the-dashboard",
+        "keyword": "Scenario",
+        "line": 14,
+        "name": "Valid admin credentials open the dashboard",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I am on the login page",
+            "result": {
+              "status": "passed",
+              "duration": 4061000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "I sign in as the admin user",
+            "result": {
+              "status": "passed",
+              "duration": 2413000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 3221000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-306"
+          },
+          {
+            "name": "@signed-out"
+          },
+          {
+            "name": "@TC-AUTH-002",
+            "line": 13
+          },
+          {
+            "name": "@smoke",
+            "line": 13
+          },
+          {
+            "name": "@sanity",
+            "line": 13
+          },
+          {
+            "name": "@regression",
+            "line": 13
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-login",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login",
+    "tags": [],
+    "uri": "features/e2e/auth/login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;the-dashboard-opens-after-sign-in-with-its-heading-and-footer",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "The dashboard opens after sign-in with its heading and footer",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 6825000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 112000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "I see the \"Dashboard\" heading",
+            "result": {
+              "status": "passed",
+              "duration": 94000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "the footer shows the OrangeHRM version text",
+            "result": {
+              "status": "passed",
+              "duration": 121000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-001",
+            "line": 9
+          },
+          {
+            "name": "@smoke",
+            "line": 9
+          },
+          {
+            "name": "@sanity",
+            "line": 9
+          },
+          {
+            "name": "@regression",
+            "line": 9
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;all-seven-dashboard-widgets-are-shown-with-their-titles",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "All seven dashboard widgets are shown with their titles",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 8062000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Time at Work"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "My Actions"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Quick Launch"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Buzz Latest Posts"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employees on Leave Today"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employee Distribution by Sub Unit"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Employee Distribution by Location"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "I see these dashboard widgets",
+            "result": {
+              "status": "passed",
+              "duration": 181000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-002",
+            "line": 15
+          },
+          {
+            "name": "@smoke",
+            "line": 15
+          },
+          {
+            "name": "@regression",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "dashboard;a-signed-in-user-lands-on-a-dashboard-with-its-widgets-and-a-side-menu-to-reach-every-module;the-side-menu-lists-the-application-modules-and-a-module-link-opens-its-screen",
+        "keyword": "Scenario",
+        "line": 27,
+        "name": "The side menu lists the application modules and a module link opens its screen",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 7,
+            "name": "I open the dashboard",
+            "result": {
+              "status": "passed",
+              "duration": 7245000000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Admin"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "PIM"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Leave"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Time"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Recruitment"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "My Info"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Performance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Dashboard"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Directory"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Maintenance"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Claim"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Buzz"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "the side menu lists these modules",
+            "result": {
+              "status": "passed",
+              "duration": 110000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 41,
+            "name": "I open the \"PIM\" module from the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 4321000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 42,
+            "name": "I see the \"PIM\" heading",
+            "result": {
+              "status": "passed",
+              "duration": 108000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 43,
+            "name": "I open the \"Dashboard\" module from the side menu",
+            "result": {
+              "status": "passed",
+              "duration": 1707000000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 44,
+            "name": "the dashboard is shown",
+            "result": {
+              "status": "passed",
+              "duration": 100000000
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@PROJ-100"
+          },
+          {
+            "name": "@TC-DASH-008",
+            "line": 26
+          },
+          {
+            "name": "@smoke",
+            "line": 26
+          },
+          {
+            "name": "@regression",
+            "line": 26
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "chromium-›-dashboard",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Dashboard",
+    "tags": [],
+    "uri": "features/e2e/dashboard/dashboard.feature"
+  }
+]
